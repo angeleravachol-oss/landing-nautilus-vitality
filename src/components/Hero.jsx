@@ -67,11 +67,11 @@ export default function Hero() {
 
         <div className="hero-img w-full md:w-[45%] relative mt-16 md:mt-0">
           {/* Lueur dorée massive derrière */}
-          <div className="absolute left-1/2 top-1/2 h-[30rem] w-[30rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(235,213,141,0.15),transparent_70%)] blur-[80px] pointer-events-none"></div>
+          <div className="absolute left-1/2 top-1/2 h-[24rem] w-[24rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(235,213,141,0.15),transparent_70%)] blur-[80px] pointer-events-none"></div>
           
           {/* Cadre Arche Premium */}
-          <div className="relative mx-auto aspect-[3/4] w-full max-w-[420px] overflow-hidden rounded-t-[200px] rounded-b-[40px] border border-white/15 bg-[linear-gradient(160deg,rgba(255,255,255,0.08),rgba(255,255,255,0.01))] p-3 shadow-[0_30px_100px_rgba(2,10,18,0.5)] backdrop-blur-3xl">
-            <div className="relative h-full w-full overflow-hidden rounded-t-[188px] rounded-b-[32px] bg-[radial-gradient(ellipse_at_top,rgba(255,255,255,0.05),transparent)]">
+          <div className="relative mx-auto aspect-[3/4] w-[88%] max-w-[360px] overflow-hidden rounded-[46%] border border-white/15 bg-[linear-gradient(160deg,rgba(255,255,255,0.08),rgba(255,255,255,0.01))] p-3 shadow-[0_30px_100px_rgba(2,10,18,0.5)] backdrop-blur-3xl">
+            <div className="relative h-full w-full overflow-hidden rounded-[50%] bg-[radial-gradient(ellipse_at_top,rgba(255,255,255,0.05),transparent)]">
               {/* Fallback color during image load */}
               <div className="absolute inset-0 bg-[#041120]/50"></div>
               
